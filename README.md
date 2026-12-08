@@ -17,7 +17,7 @@
 
 M5Stack Tab5 の画面に CO2・温度・湿度・気圧を大きく表示する据え置き型のモニターです。24 時間分のグラフや、換気・熱中症の音声アラームがあります。
 
-- つなぎ方: Tab5 の PORT.A は 5V なので、[変換基板（grove2qwiic-3v3）](https://github.com/ynug/tab5-env-monitor/tree/main/hardware) で 3.3V にしてから Qwiic ケーブルでつなぎます
+- つなぎ方: Tab5 背面の M5-Bus に Qwiic ケーブルで直接つなぎます（1 番 GND / 12 番 3.3V / 23 番 SDA / 22 番 SCL）
 - センサーのドライバー: C（ESP-IDF）
 
 ### [home-display](https://github.com/ynug/home-display)（Raspberry Pi）
